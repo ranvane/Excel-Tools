@@ -1,0 +1,4 @@
+#ubuntu下安装tkinter：sudo apt install -y python3-tk
+loguru
+openpyxl
+tkinterdnd2
